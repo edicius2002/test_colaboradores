@@ -1,5 +1,5 @@
 from pydantic import BaseModel
-from typing import List, Dict, Any
+from typing import Optional, List, Dict, Any
 
 
 class TranscriptSegment(BaseModel):
@@ -22,8 +22,8 @@ class EvaluateOneResponse(BaseModel):
 class EvaluateAllItem(BaseModel):
     audio: str
     status: str
-    result: Dict[str, Any] | None = None
-    error: str | None = None
+    result: Optional[Dict[str, Any]] = None
+    error: Optional[str] = None
 
 
 class EvaluateAllResponse(BaseModel):
