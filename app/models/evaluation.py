@@ -1,5 +1,5 @@
 import datetime
-
+from typing import Union, Optional
 from app.models.prompt import Prompt
 
 
@@ -8,7 +8,7 @@ class AIResponse:
     def __init__(
         self,
         name: str,
-        result: str | bool | list | dict | None,
+        result: Union[str, bool, list, dict, None],
         reasoning: str
 
     ) -> None:

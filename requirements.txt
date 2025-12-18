@@ -1,6 +1,6 @@
 FastAPI
 uvicorn
-pydantic
+pydantic<2
 sqlalchemy
 databases
 python-dotenv
